@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+fastapi
+uvicorn[standard]
+segmentation-models-pytorch
+torchgeo
+rasterio
+geopandas
+opencv-python
+numpy
+matplotlib
+scikit-learn
+albumentations
+tqdm
+Pillow
+pytest
