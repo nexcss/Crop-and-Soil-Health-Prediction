@@ -1,5 +1,7 @@
 <<<<<<< HEAD
 # Crop and Soil Health ML
+This project aims to develop machine learning models for predicting crop and soil health using deep learning techniques. The primary focus is on creating a U-Net model for semantic segmentation of crop health and a Convolutional Neural Network (CNN) for predicting soil properties.
+
 
 This repository contains two computer-vision pipelines:
 
@@ -114,6 +116,5 @@ Run tests:
 python3 -m pytest -q
 ```
 =======
-# Crop-and-Soil-Health-Prediction
-This project aims to develop machine learning models for predicting crop and soil health using deep learning techniques. The primary focus is on creating a U-Net model for semantic segmentation of crop health and a Convolutional Neural Network (CNN) for predicting soil properties.
->>>>>>> 01616ab17f3e921697938bfabec823062dc0aeb6
+
+
